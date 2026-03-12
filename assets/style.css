@@ -242,18 +242,6 @@ nav {
 .card h3 { font-size: 1.15rem; margin-bottom: 10px; }
 .card p { color: var(--text-muted); font-size: 15px; }
 
-/* ===== VIDEO SECTION ===== */
-.video-section { background: #fff; padding: 80px 0; }
-.video-section h2 { text-align: center; font-size: clamp(1.75rem, 3vw, 2.5rem); margin-bottom: 36px; }
-.video-wrapper {
-  max-width: 900px;
-  margin: 0 auto;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  box-shadow: var(--shadow-lg);
-}
-.video-wrapper video { width: 100%; display: block; }
-
 /* ===== FOOTER CTA BANNER ===== */
 .footer-cta {
   background: var(--dark);
