@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — ARInventory</title>
+  <meta name="description" content="Read the latest insights on inventory management, AR technology, and warehouse optimization from the ARInventory team." />
+  <link rel="icon" href="../assets/images/fav.png" />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container">
+    <nav>
+      <a href="../index.html" class="nav-logo"><img src="../assets/images/logo.png" alt="ARInventory" /></a>
+      <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+      <div class="nav-links" id="navLinks">
+        <a href="../index.html">Home</a>
+        <a href="../features/index.html">Features</a>
+        <a href="index.html" class="active">Blog</a>
+        <a href="../contact-us/index.html">Contact Us</a>
+        <div class="nav-cta"><a href="../contact-us/index.html" class="btn btn-primary">Find Out More</a></div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- BLOG HERO -->
+<section class="blog-hero">
+  <div class="container">
+    <span class="tag">Insights &amp; Resources</span>
+    <h1>ARInventory Blog</h1>
+    <p>Stay informed with the latest insights on inventory management, AR technology, and warehouse optimization.</p>
+  </div>
+</section>
+
+<!-- BLOG CONTENT -->
+<section class="blog-section">
+  <div class="container">
+
+    <!-- Category Filter -->
+    <div class="category-filter" id="categoryFilter">
+      <button class="cat-btn active" data-cat="all">All Posts</button>
+      <button class="cat-btn" data-cat="basics">Basics of Inventory Management</button>
+      <button class="cat-btn" data-cat="optimization">Inventory Optimization Techniques</button>
+      <button class="cat-btn" data-cat="uncategorized">Uncategorized</button>
+    </div>
+
+    <div class="blog-layout">
+      <!-- Blog Posts -->
+      <div class="blog-grid" id="blogGrid">
+
+        <article class="blog-card" data-cat="optimization">
+          <div class="blog-card-img">📈</div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-cat-tag">Inventory Optimization Techniques</span>
+              <span class="blog-date">June 25, 2024</span>
+            </div>
+            <h3>5 Essential Inventory Optimization Techniques to Boost Your Business</h3>
+            <p class="blog-card-author">By Christopher Ramcharran</p>
+            <p style="color: var(--text-muted); font-size:14px; margin-bottom: 16px;">Effective inventory management is crucial for business success. Discover five proven optimization techniques that can transform your warehouse operations and boost profitability.</p>
+            <a href="#" class="blog-read-more">Read More →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-cat="basics">
+          <div class="blog-card-img">📚</div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-cat-tag">Basics of Inventory Management</span>
+              <span class="blog-date">June 25, 2024</span>
+            </div>
+            <h3>Unpacking the Basics of Inventory Management: Essential Strategies for Success</h3>
+            <p class="blog-card-author">By Christopher Ramcharran</p>
+            <p style="color: var(--text-muted); font-size:14px; margin-bottom: 16px;">Introduction to the core principles of inventory management. Learn essential strategies that every warehouse manager should know to keep operations running smoothly.</p>
+            <a href="#" class="blog-read-more">Read More →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-cat="uncategorized">
+          <div class="blog-card-img">📦</div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-cat-tag">Stock Management</span>
+              <span class="blog-date">June 19, 2024</span>
+            </div>
+            <h3>Stock Management</h3>
+            <p class="blog-card-author">By Christopher Ramcharran</p>
+            <p style="color: var(--text-muted); font-size:14px; margin-bottom: 16px;">Stock management is the process of managing the goods your business holds in storage. Learn how modern AR tools are changing the game for stock control.</p>
+            <a href="#" class="blog-read-more">Read More →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-cat="uncategorized">
+          <div class="blog-card-img">📍</div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-cat-tag">Location Tracking</span>
+              <span class="blog-date">June 19, 2024</span>
+            </div>
+            <h3>Location Tracking</h3>
+            <p class="blog-card-author">By Christopher Ramcharran</p>
+            <p style="color: var(--text-muted); font-size:14px; margin-bottom: 16px;">Looking to keep track of your inventory's exact location? Discover how AR-powered location tracking can eliminate the endless search for items in large warehouses.</p>
+            <a href="#" class="blog-read-more">Read More →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-cat="uncategorized">
+          <div class="blog-card-img">🔔</div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-cat-tag">Alerts</span>
+              <span class="blog-date">June 19, 2024</span>
+            </div>
+            <h3>Low-Stock Alerts</h3>
+            <p class="blog-card-author">By Christopher Ramcharran</p>
+            <p style="color: var(--text-muted); font-size:14px; margin-bottom: 16px;">At ARInventory, we understand that a business owner's worst fear is running out of stock unexpectedly. See how intelligent low-stock alerts keep you one step ahead.</p>
+            <a href="#" class="blog-read-more">Read More →</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Sidebar -->
+      <aside class="blog-sidebar">
+        <div class="sidebar-widget">
+          <h4>Categories</h4>
+          <div class="sidebar-cats">
+            <div class="sidebar-cat" onclick="filterCat('all')">
+              All Posts <span class="count">5</span>
+            </div>
+            <div class="sidebar-cat" onclick="filterCat('basics')">
+              Basics of Inventory Management <span class="count">1</span>
+            </div>
+            <div class="sidebar-cat" onclick="filterCat('optimization')">
+              Inventory Optimization Techniques <span class="count">1</span>
+            </div>
+            <div class="sidebar-cat" onclick="filterCat('uncategorized')">
+              Uncategorized <span class="count">3</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sidebar-widget">
+          <h4>Most Recent Posts</h4>
+          <div class="recent-posts">
+            <div class="recent-post">
+              <a href="#">5 Essential Inventory Optimization Techniques&hellip;</a>
+              <span class="rp-date">By Christopher Ramcharran &middot; June 25, 2024</span>
+            </div>
+            <div class="recent-post">
+              <a href="#">Unpacking the Basics of Inventory Management&hellip;</a>
+              <span class="rp-date">By Christopher Ramcharran &middot; June 25, 2024</span>
+            </div>
+            <div class="recent-post">
+              <a href="#">Stock Management</a>
+              <span class="rp-date">By Christopher Ramcharran &middot; June 19, 2024</span>
+            </div>
+            <div class="recent-post">
+              <a href="#">Location Tracking</a>
+              <span class="rp-date">By Christopher Ramcharran &middot; June 19, 2024</span>
+            </div>
+            <div class="recent-post">
+              <a href="#">Low-Stock Alerts</a>
+              <span class="rp-date">By Christopher Ramcharran &middot; June 19, 2024</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER CTA BANNER -->
+<section class="footer-cta">
+  <img src="../assets/images/white-logo.png" alt="ARInventory" />
+  <h2>Revolutionize Your Inventory Management with Augmented Reality</h2>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/images/white-logo.png" alt="ARInventory" />
+        <p>Inventory management powered by augmented reality for the modern warehouse.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Support</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../contact-us/index.html">Contact Us</a></li>
+          <li><a href="../features/index.html">Features</a></li>
+          <li><a href="index.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../features/index.html">Features</a></li>
+          <li><a href="index.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Subscribe to Us</h4>
+        <form class="subscribe-form" onsubmit="handleSubscribe(event, this)">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2025 arinventory.app. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('navToggle').addEventListener('click', () =>
+    document.getElementById('navLinks').classList.toggle('open'));
+
+  function filterCat(cat) {
+    const cards = document.querySelectorAll('.blog-card');
+    const btns = document.querySelectorAll('.cat-btn');
+    btns.forEach(b => b.classList.toggle('active', b.dataset.cat === cat));
+    cards.forEach(card => {
+      card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
+    });
+  }
+
+  document.querySelectorAll('.cat-btn').forEach(btn => {
+    btn.addEventListener('click', () => filterCat(btn.dataset.cat));
+  });
+
+  function handleSubscribe(e, form) {
+    e.preventDefault();
+    const btn = form.querySelector('button');
+    btn.textContent = 'Subscribed!';
+    btn.style.background = '#2ecc71';
+    setTimeout(() => { btn.textContent = 'Subscribe'; btn.style.background = ''; form.reset(); }, 3000);
+  }
+</script>
+</body>
+</html>

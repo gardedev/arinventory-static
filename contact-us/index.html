@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up for BETA — ARInventory</title>
+  <meta name="description" content="Join the ARInventory BETA program and be first to access cutting-edge AR inventory management features." />
+  <link rel="icon" href="../assets/images/fav.png" />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container">
+    <nav>
+      <a href="../index.html" class="nav-logo"><img src="../assets/images/logo.png" alt="ARInventory" /></a>
+      <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+      <div class="nav-links" id="navLinks">
+        <a href="../index.html">Home</a>
+        <a href="../features/index.html">Features</a>
+        <a href="../blog/index.html">Blog</a>
+        <a href="index.html" class="active">Contact Us</a>
+        <div class="nav-cta"><a href="index.html" class="btn btn-primary">Find Out More</a></div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- CONTACT HERO + FORM -->
+<section class="contact-hero">
+  <div class="container">
+    <div class="contact-hero-inner">
+      <div class="contact-info">
+        <span class="tag" style="color: var(--cyan);">Beta Program</span>
+        <h1>Sign Up for BETA Access</h1>
+        <p>Joining our BETA program offers the unique opportunity to be at the forefront of innovative inventory management solutions. As a BETA participant, you'll have early access to cutting-edge features and technologies.</p>
+        <div class="contact-info-items">
+          <div class="contact-info-item">
+            <div class="ci-icon">🥽</div>
+            <span>Early access to AR inventory features</span>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon">📊</div>
+            <span>Real-time tracking &amp; analytics dashboard</span>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon">🔗</div>
+            <span>WMS &amp; ERP integration support</span>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon">💬</div>
+            <span>Direct feedback channel with our team</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <h2>Request Beta Access</h2>
+        <form class="form_contact" id="betaForm" novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="company">Company Name</label>
+              <input type="text" id="company" name="company" placeholder="Acme Warehousing Inc." required />
+            </div>
+            <div class="form-field">
+              <label for="contact_name">Contact Name</label>
+              <input type="text" id="contact_name" name="contact_name" placeholder="John Smith" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Contact Email</label>
+              <input type="email" id="email" name="email" placeholder="john@company.com" required />
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" />
+            </div>
+            <div class="form-field">
+              <label for="warehouse_size">Warehouse Size</label>
+              <select id="warehouse_size" name="warehouse_size" required>
+                <option value="" disabled selected>Select size</option>
+                <option value="under-10k">Under 10k sq ft</option>
+                <option value="10k-50k">10k–50k sq ft</option>
+                <option value="50k-100k">50k–100k sq ft</option>
+                <option value="over-100k">Over 100k+ sq ft</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="locations">Number of Warehouse Locations</label>
+              <select id="locations" name="locations" required>
+                <option value="" disabled selected>Select range</option>
+                <option value="1-5">1–5</option>
+                <option value="6-10">6–10</option>
+                <option value="11+">11+</option>
+              </select>
+            </div>
+            <div class="form-field full">
+              <label>Interest in Specific Features</label>
+              <div class="checkbox-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" name="features" value="real-time" />
+                  Real-Time Tracking
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" name="features" value="ar-viz" />
+                  AR Visualization
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" name="features" value="analytics" />
+                  Data Analytics
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" name="features" value="other" />
+                  Other
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <p class="validnumber" style="display:none; color:#ff6b6b; margin-top:8px; font-size:13px;">Please enter a valid contact number or email.</p>
+
+          <div class="form-submit" style="margin-top: 24px;">
+            <button type="submit" class="btn btn-primary" style="width:100%; font-size:16px; padding:15px;">
+              Sign Up for Beta
+            </button>
+          </div>
+        </form>
+
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">🎉</div>
+          <h3>You're on the list!</h3>
+          <p>Thanks for signing up for ARInventory BETA. We'll be in touch soon with your early access details.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER CTA BANNER -->
+<section class="footer-cta">
+  <img src="../assets/images/white-logo.png" alt="ARInventory" />
+  <h2>Revolutionize Your Inventory Management with Augmented Reality</h2>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/images/white-logo.png" alt="ARInventory" />
+        <p>Inventory management powered by augmented reality for the modern warehouse.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Support</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="index.html">Contact Us</a></li>
+          <li><a href="../features/index.html">Features</a></li>
+          <li><a href="../blog/index.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../features/index.html">Features</a></li>
+          <li><a href="../blog/index.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Subscribe to Us</h4>
+        <form class="subscribe-form" onsubmit="handleSubscribe(event, this)">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2025 arinventory.app. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('navToggle').addEventListener('click', () =>
+    document.getElementById('navLinks').classList.toggle('open'));
+
+  document.getElementById('betaForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const email = this.querySelector('#email').value;
+    const company = this.querySelector('#company').value;
+    if (!email || !company) return;
+    this.style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+  });
+
+  function handleSubscribe(e, form) {
+    e.preventDefault();
+    const btn = form.querySelector('button');
+    btn.textContent = 'Subscribed!';
+    btn.style.background = '#2ecc71';
+    setTimeout(() => { btn.textContent = 'Subscribe'; btn.style.background = ''; form.reset(); }, 3000);
+  }
+</script>
+</body>
+</html>
